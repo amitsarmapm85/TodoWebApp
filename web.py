@@ -22,4 +22,4 @@ for index, todo in enumerate(todos):
 
 st.text_input(label="",placeholder="Add a todo to your list", on_change=add_todo, key="add_todo")
 
-st.session_state
+#st.session_state
